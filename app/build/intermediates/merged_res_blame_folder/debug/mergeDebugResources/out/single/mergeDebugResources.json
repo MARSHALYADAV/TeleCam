@@ -1,0 +1,10 @@
+[
+    {
+        "merged": "/Users/marshalyadav/.gradle/daemon/8.13/com.example.telecam.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "/Users/marshalyadav/.gradle/daemon/8.13/com.example.telecam.app-main-38:/layout/activity_main.xml"
+    },
+    {
+        "merged": "com.example.telecam.app-debug-36:/layout_activity_main.xml.flat",
+        "source": "com.example.telecam.app-main-38:/layout/activity_main.xml"
+    }
+]

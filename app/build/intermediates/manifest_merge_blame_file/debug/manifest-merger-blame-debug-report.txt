@@ -1,0 +1,156 @@
+1<?xml version="1.0" encoding="utf-8"?>
+2<manifest xmlns:android="http://schemas.android.com/apk/res/android"
+3    package="com.example.telecam"
+4    android:versionCode="1"
+5    android:versionName="1.0" >
+6
+7    <uses-sdk
+8        android:minSdkVersion="24"
+9        android:targetSdkVersion="34" />
+10
+11    <uses-feature android:name="android.hardware.camera.any" />
+11-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:5:5-64
+11-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:5:19-61
+12
+13    <uses-permission android:name="android.permission.CAMERA" />
+13-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:6:5-65
+13-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:6:22-62
+14    <uses-permission android:name="android.permission.INTERNET" />
+14-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:7:5-67
+14-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:7:22-64
+15
+16    <permission
+16-->[androidx.core:core:1.12.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/59bb60ad9d6e1fd9b40f042b9099c4e2/transformed/core-1.12.0/AndroidManifest.xml:22:5-24:47
+17        android:name="com.example.telecam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION"
+17-->[androidx.core:core:1.12.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/59bb60ad9d6e1fd9b40f042b9099c4e2/transformed/core-1.12.0/AndroidManifest.xml:23:9-81
+18        android:protectionLevel="signature" />
+18-->[androidx.core:core:1.12.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/59bb60ad9d6e1fd9b40f042b9099c4e2/transformed/core-1.12.0/AndroidManifest.xml:24:9-44
+19
+20    <uses-permission android:name="com.example.telecam.DYNAMIC_RECEIVER_NOT_EXPORTED_PERMISSION" />
+20-->[androidx.core:core:1.12.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/59bb60ad9d6e1fd9b40f042b9099c4e2/transformed/core-1.12.0/AndroidManifest.xml:26:5-97
+20-->[androidx.core:core:1.12.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/59bb60ad9d6e1fd9b40f042b9099c4e2/transformed/core-1.12.0/AndroidManifest.xml:26:22-94
+21
+22    <application
+22-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:9:5-28:19
+23        android:allowBackup="true"
+23-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:10:9-35
+24        android:appComponentFactory="androidx.core.app.CoreComponentFactory"
+24-->[androidx.core:core:1.12.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/59bb60ad9d6e1fd9b40f042b9099c4e2/transformed/core-1.12.0/AndroidManifest.xml:28:18-86
+25        android:dataExtractionRules="@xml/data_extraction_rules"
+25-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:11:9-65
+26        android:debuggable="true"
+27        android:extractNativeLibs="false"
+28        android:fullBackupContent="@xml/backup_rules"
+28-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:12:9-54
+29        android:icon="@mipmap/ic_launcher"
+29-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:13:9-43
+30        android:label="@string/app_name"
+30-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:14:9-41
+31        android:roundIcon="@mipmap/ic_launcher_round"
+31-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:15:9-54
+32        android:supportsRtl="true"
+32-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:16:9-35
+33        android:theme="@style/Theme.TeleCam" >
+33-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:17:9-45
+34        <activity
+34-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:19:9-27:20
+35            android:name="com.example.telecam.MainActivity"
+35-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:20:13-41
+36            android:exported="true" >
+36-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:21:13-36
+37            <intent-filter>
+37-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:22:13-26:29
+38                <action android:name="android.intent.action.MAIN" />
+38-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:23:17-69
+38-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:23:25-66
+39
+40                <category android:name="android.intent.category.LAUNCHER" />
+40-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:25:17-77
+40-->/Users/marshalyadav/AndroidStudioProjects/TeleCam/app/src/main/AndroidManifest.xml:25:27-74
+41            </intent-filter>
+42        </activity>
+43
+44        <service
+44-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:24:9-33:19
+45            android:name="androidx.camera.core.impl.MetadataHolderService"
+45-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:25:13-75
+46            android:enabled="false"
+46-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:26:13-36
+47            android:exported="false" >
+47-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:27:13-37
+48            <meta-data
+48-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:30:13-32:89
+49                android:name="androidx.camera.core.impl.MetadataHolderService.DEFAULT_CONFIG_PROVIDER"
+49-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:31:17-103
+50                android:value="androidx.camera.camera2.Camera2Config$DefaultProvider" />
+50-->[androidx.camera:camera-camera2:1.3.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/9082d7308af6d1d75901ae14d83ebb33/transformed/camera-camera2-1.3.1/AndroidManifest.xml:32:17-86
+51        </service>
+52
+53        <provider
+53-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:24:9-32:20
+54            android:name="androidx.startup.InitializationProvider"
+54-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:25:13-67
+55            android:authorities="com.example.telecam.androidx-startup"
+55-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:26:13-68
+56            android:exported="false" >
+56-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:27:13-37
+57            <meta-data
+57-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:29:13-31:52
+58                android:name="androidx.emoji2.text.EmojiCompatInitializer"
+58-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:30:17-75
+59                android:value="androidx.startup" />
+59-->[androidx.emoji2:emoji2:1.2.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/ce34697f09fdaa5a70966d9526fd2d93/transformed/emoji2-1.2.0/AndroidManifest.xml:31:17-49
+60            <meta-data
+60-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/7b3c7d6fe57c6843b5c789c4521f225d/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:29:13-31:52
+61                android:name="androidx.lifecycle.ProcessLifecycleInitializer"
+61-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/7b3c7d6fe57c6843b5c789c4521f225d/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:30:17-78
+62                android:value="androidx.startup" />
+62-->[androidx.lifecycle:lifecycle-process:2.6.1] /Users/marshalyadav/.gradle/caches/8.13/transforms/7b3c7d6fe57c6843b5c789c4521f225d/transformed/lifecycle-process-2.6.1/AndroidManifest.xml:31:17-49
+63            <meta-data
+63-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:29:13-31:52
+64                android:name="androidx.profileinstaller.ProfileInstallerInitializer"
+64-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:30:17-85
+65                android:value="androidx.startup" />
+65-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:31:17-49
+66        </provider>
+67
+68        <receiver
+68-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:34:9-52:20
+69            android:name="androidx.profileinstaller.ProfileInstallReceiver"
+69-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:35:13-76
+70            android:directBootAware="false"
+70-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:36:13-44
+71            android:enabled="true"
+71-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:37:13-35
+72            android:exported="true"
+72-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:38:13-36
+73            android:permission="android.permission.DUMP" >
+73-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:39:13-57
+74            <intent-filter>
+74-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:40:13-42:29
+75                <action android:name="androidx.profileinstaller.action.INSTALL_PROFILE" />
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:17-91
+75-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:41:25-88
+76            </intent-filter>
+77            <intent-filter>
+77-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:43:13-45:29
+78                <action android:name="androidx.profileinstaller.action.SKIP_FILE" />
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:17-85
+78-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:44:25-82
+79            </intent-filter>
+80            <intent-filter>
+80-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:46:13-48:29
+81                <action android:name="androidx.profileinstaller.action.SAVE_PROFILE" />
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:17-88
+81-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:47:25-85
+82            </intent-filter>
+83            <intent-filter>
+83-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:49:13-51:29
+84                <action android:name="androidx.profileinstaller.action.BENCHMARK_OPERATION" />
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:17-95
+84-->[androidx.profileinstaller:profileinstaller:1.3.0] /Users/marshalyadav/.gradle/caches/8.13/transforms/168e87322e6d10a7fe1be549e5de225f/transformed/profileinstaller-1.3.0/AndroidManifest.xml:50:25-92
+85            </intent-filter>
+86        </receiver>
+87    </application>
+88
+89</manifest>

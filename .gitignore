@@ -1,0 +1,31 @@
+# IDE files
+.idea/
+*.iml
+
+# Build files
+build/
+
+# Local properties
+local.properties
+
+# Gradle files
+.gradle/
+gradle-wrapper.properties
+
+# Keystore files
+*.jks
+*.keystore
+
+# Google services
+google-services.json
+
+# Crashlytics
+com_crashlytics_export_strings.xml
+
+# Captures
+*.ap_
+*.apk
+*.aab
+
+# Log files
+*.log
